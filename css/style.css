@@ -28,4 +28,3 @@ li:first-child{border-top:0}
 .p.ask{color:var(--ask);background:var(--ask-bg);font:600 13px Figtree,"Noto Sans Ethiopic",sans-serif;text-align:center;line-height:1.25}
 .empty{text-align:center;color:var(--mute);padding:40px 0}
 footer{text-align:center;color:var(--mute);font-size:13px;padding:0 16px 32px}
-     
