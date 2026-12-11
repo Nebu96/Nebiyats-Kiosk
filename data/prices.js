@@ -1,7 +1,7 @@
-/* PRICES: edit the numbers below (birr). Use null for "ask at the counter". */
+/* PRICES: edit the numbers below (birr). Use null for "ask at the counter". Optional 4th value = photo file name in the images/ folder. */
 const CATS=[
   {o:"Nyaata fi dhugaatii",a:"ምግብ እና መጠጥ",items:[
-    ["Biskuutii Finger","Finger ብስኩት",50],
+    ["Biskuutii Finger","Finger ብስኩት",50,"finger.jpg"],
     ["Biskuutii Cappuccino, Dagim, O'choco","Cappuccino, ዳግም, O'choco ብስኩት",20],
     ["Biskuutii Moya, Nice","ሞያ, ናይስ ብስኩት",35],
     ["Chokoleetii Rico","Rico ቸኮሌት",45],
