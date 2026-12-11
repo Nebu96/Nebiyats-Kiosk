@@ -11,8 +11,17 @@ function render(){
     if(!items.length)return;shown+=items.length;
     const h=el("h2",null,c.o);h.append(el("small",null,c.a));
     const ul=el("ul");
-    items.forEach(([o,a,p])=>{
-      const li=el("li"),n=el("div","n",o);n.append(el("span",null,a));
+    items.forEach(([o,a,p,img])=>{
+      const li=el("li"),n=el("div","n");
+      const name=img?el("button","tog",o):el("span","nm",o);
+      if(img){name.type="button";name.setAttribute("aria-expanded","false");
+        let pic=null;
+        name.onclick=()=>{
+          if(!pic){pic=el("div","pic");const im=el("img");im.src="images/"+img;im.alt=o;im.loading="lazy";im.onerror=()=>pic.replaceChildren(el("p","miss","Foto hin jiru / ፎቶ የለም"));pic.append(im);li.append(pic)}
+          const open=name.getAttribute("aria-expanded")!=="true";
+          name.setAttribute("aria-expanded",open);pic.hidden=!open;
+        }}
+      n.append(name,el("span","am",a));
       const pr=el("div","p"+(p==null?" ask":""));
       if(p==null){pr.append("Gaafadhu",document.createElement("br"),"ጠይቁ")}
       else{pr.append(p);pr.append(el("small",null,"ብር"))}
